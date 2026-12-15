@@ -1,6 +1,6 @@
 # mathplotlib
 #  Line plot
-import matplotlib.pyplot as plt
+# import matplotlib.pyplot as plt
 # student=["Mathi","Maha","Hari","Karthi","Boopathi"]
 # marks=[90,60,70,65,95]
 # plt.plot(student,marks)
@@ -80,7 +80,7 @@ import matplotlib.pyplot as plt
 
 # Scipy
 
-from scipy import constants
+# from scipy import constants
 # print("Speed of light",constants.c)
 # print("Gravity:",constants.g)
 # print("Pi:",constants.pi)
@@ -91,3 +91,167 @@ from scipy import constants
 # marks = [50, 60, 70, 80, 90]
 # print("Mean:",stats.tmean(marks))
 # print("Mode:",stats.mode(marks))
+
+# from scipy.optimize import minimize
+# def f(x):
+#     return x**2+5*x+6
+# result = minimize(f, x0=0)
+# print("Minimum value of x:", result.x[0])
+# print("Minimum point:", result.x)
+
+# from scipy.optimize import minimize
+# def f(x):
+#     return x**2-4*x+4
+# result=minimize(f,x0=0)
+# print("minimum value of x: ",result.x[0])
+# print("minimum value of function: ",result.fun)
+
+# from scipy.optimize import minimize
+# def f(x):
+#     return x**2+6*x+8
+# result=minimize(f,x0=0)
+# print("minimum value of x: ",result.x[0])
+# print("minimum value of function: ",result.fun)
+
+# Basic shapes
+# import turtle
+
+# t=turtle.Turtle()
+# t.forward(150)
+# turtle.done()
+
+# t=turtle.Turtle()
+# for i in range(3):
+#     t.forward(120)
+#     t.left(120)
+# turtle.done()
+
+#square
+
+# t=turtle.Turtle()
+# for i in range(4):
+#     t.forward(150)
+#     t.right(90)
+# turtle.done()
+
+#rectangle
+
+# t=turtle.Turtle()
+# for i in range(2):
+#     t.forward(150)
+#     t.right(90)
+#     t.forward(150)
+#     t.right(90)
+#     t.forward(150)
+# turtle.done()
+
+#circle
+
+# t=turtle.Turtle()
+# t.circle(100)
+# turtle.done()
+
+#shape
+
+# turtle.shape("turtle")
+# turtle.forward(100)
+# turtle.done()
+# turtle.shape("arrow")
+# turtle.forward(100)
+# turtle.done()
+# turtle.shape("circle")
+# turtle.forward(100)
+# turtle.done()
+
+#spiral
+
+# t=turtle.Turtle()
+# color=["red","Green","blue","yellow"]
+# for i in range(36):
+#     t.color(color[i%4])
+#     t.forward(100)
+#     t.right(100)
+#     t.right(90)
+# turtle.done()
+
+#hexagon
+
+# t=turtle.Turtle()
+# for i in range(6):
+#     t.forward(100)
+#     t.right(60)
+# turtle.done()
+
+#pentagon
+
+# t=turtle.Turtle()
+# for i in range(5):
+#     t.forward(100)
+#     t.right(72)
+# turtle.done()
+
+#star
+
+# t=turtle.Turtle()
+# for i in range(5):
+#     t.forward(150)
+#     t.right(144)
+# turtle.done()
+
+# flower using circle
+
+# t=turtle.Turtle()
+# colors = ["red","orange","yellow","green","blue","purple"]
+# for c in colors:
+#     t.color(c)
+#     t.circle(50)
+#     t.end_fill()
+#     t.right(60)
+# turtle.done()
+
+#Mini projects
+#student marks visualization
+# import matplotlib.pyplot as plt
+# names = []
+# marks = []
+# for i in range(5):
+#     name = input("Enter student name: ")
+#     mark = int(input("Enter marks: "))
+#     names.append(name)
+#     marks.append(mark)
+# plt.bar(names, marks)
+# plt.title("Student Marks Visualization")
+# plt.xlabel("Student Names")
+# plt.ylabel("Marks")
+# plt.show()
+
+#Monthly sales analysis
+#Line plot
+# import matplotlib.pyplot as plt
+# month=["January","February","March","April","May","June"]
+# sales=[34,56,67,78,89,90]
+# plt.plot(sales,month)
+# plt.title("Monthly Sales")
+# plt.xlabel("sales")
+# plt.ylabel("month")
+# plt.show()
+
+# #Bar plot
+# import matplotlib.pyplot as plt
+# month=["January","February","March","April","May","June"]
+# sales=[34,56,67,78,89,90]
+# plt.bar(sales,month)
+# plt.title("Monthly Sales")
+# plt.xlabel("sales")
+# plt.ylabel("month")
+# plt.show()
+
+#Student Performance Analysis
+# from scipy import stats
+# import matplotlib.pyplot as plt
+# marks=[23,34,45,56,78,67,89,98,39,73]
+# print("mean:",stats.tmean(marks))
+# print("mode:",stats.mode(marks))
+# plt.hist(marks)
+# plt.show()
+
